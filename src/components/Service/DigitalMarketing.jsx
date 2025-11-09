@@ -2,7 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Megaphone, PieChart, Globe, Zap, ShieldCheck } from "lucide-react";
-
+import Digitel from "../../assets/digitland.jpg" 
 const DigitalMarketing = () => {
   const features = [
     {
@@ -35,9 +35,9 @@ const DigitalMarketing = () => {
   return (
     <section className="min-h-screen bg-gradient-to-br from-gray-950 via-black to-gray-900 text-gray-100">
       {/* Hero Section */}
-      <div className="relative h-[70vh] flex flex-col items-center justify-center text-center overflow-hidden">
+      <div className="relative h-[100vh] flex flex-col items-center justify-center text-center overflow-hidden">
         <img
-          src="https://source.unsplash.com/1600x900/?digital-marketing,social-media,seo"
+          src={Digitel}
           alt="Digital Marketing"
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />

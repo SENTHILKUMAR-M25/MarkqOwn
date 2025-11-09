@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ShieldCheck, Lock, Eye, Network, AlertTriangle, Server } from "lucide-react";
-
+import Cyber from "../../assets/cyperland.jpg"
 const CyberSecurity = () => {
   const features = [
     {
@@ -29,9 +29,9 @@ const CyberSecurity = () => {
   return (
     <section className="min-h-screen bg-gradient-to-br from-gray-950 via-black to-gray-900 text-gray-100">
       {/* Hero Section */}
-      <div className="relative h-[70vh] flex items-center justify-center text-center overflow-hidden">
+      <div className="relative h-[100vh] flex items-center justify-center text-center overflow-hidden">
         <img
-          src="https://source.unsplash.com/1600x900/?cybersecurity,network,technology"
+          src={Cyber}
           alt="Cyber Security"
           className="absolute inset-0 w-full h-full object-cover opacity-25"
         />

@@ -30,12 +30,18 @@ const CRMERPWorkflow = () => {
   return (
     <section className="min-h-screen bg-gradient-to-br from-gray-950 via-black to-gray-900 text-gray-100">
       {/* Hero Section */}
-      <div className="relative h-[70vh] flex flex-col items-center justify-center text-center overflow-hidden">
+      <div className="relative h-[100vh] flex flex-col items-center justify-center text-center overflow-hidden">
+        {/* Background Image */}
         <img
-          src="https://source.unsplash.com/1600x900/?erp,crm,business,workflow"
+          src="https://i.pinimg.com/736x/33/f3/d8/33f3d8756c926025ef056397a209eb71.jpg"
           alt="CRM ERP Workflow"
-          className="absolute inset-0 w-full h-full object-cover opacity-20"
+          className="absolute inset-0 w-full h-full object-cover"
         />
+
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-black/50"></div> {/* 50% black overlay */}
+
+        {/* Content */}
         <div className="relative z-10 px-6">
           <motion.div
             initial={{ y: 40, opacity: 0 }}
@@ -60,6 +66,7 @@ const CRMERPWorkflow = () => {
           </p>
         </div>
       </div>
+
 
       {/* Features Section */}
       <div className="max-w-6xl mx-auto px-6 py-20 space-y-16">

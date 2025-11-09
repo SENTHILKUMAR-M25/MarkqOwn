@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ShoppingCart, CreditCard, Server, Zap, Cpu } from "lucide-react";
-
+import ecommerce from "../../assets/ecomland.jpg" 
 const Ecommerce = () => {
   const features = [
     {
@@ -29,11 +29,11 @@ const Ecommerce = () => {
   return (
     <section className="min-h-screen bg-gradient-to-br from-gray-950 via-black to-gray-900 text-gray-100">
       {/* Hero Section */}
-      <div className="relative h-[70vh] flex flex-col items-center justify-center text-center overflow-hidden">
+      <div className="relative h-[100vh] flex flex-col items-center justify-center text-center overflow-hidden">
         <img
-          src="https://source.unsplash.com/1600x900/?ecommerce,shopping,store"
+          src={ecommerce}
           alt="E-Commerce Development"
-          className="absolute inset-0 w-full h-full object-cover opacity-25"
+          className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
         <div className="relative z-10 px-6">
           <motion.div

@@ -1,9 +1,10 @@
 // src/pages/services/ApplicationDevelopment.jsx
-import React from "react";
+import React , { useState } from "react";
 import { motion } from "framer-motion";
 import { Smartphone, Code2, Zap, ShieldCheck } from "lucide-react";
-
+import PopupForm from "../EnquiryFrom.jsx";
 const ApplicationDevelopment = () => {
+   const [open, setOpen] = useState(false);
   const features = [
     {
       icon: <Smartphone size={40} className="text-pink-400" />,
@@ -32,7 +33,7 @@ const ApplicationDevelopment = () => {
       {/* Hero Section */}
       <div className="relative h-[70vh] flex flex-col items-center justify-center text-center overflow-hidden">
         <img
-          src="https://source.unsplash.com/1600x900/?mobile-app,app-development"
+          src="https://www.freepik.com/free-vector/gradient-ui-ux-background_17349978.htm#fromView=search&page=1&position=9&uuid=e55e907b-a5f2-481d-bf32-d2d1e18f2404&query=app+development"
           alt="Application Development"
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />
@@ -178,11 +179,13 @@ const ApplicationDevelopment = () => {
           </p>
           <motion.button
             whileHover={{ scale: 1.1 }}
+            onClick={() => setOpen(true)}
             className="mt-8 inline-block bg-white text-pink-700 font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-pink-200 transition-all"
           >
             Start App Development →
           </motion.button>
         </motion.div>
+         <PopupForm isOpen={open} onClose={() => setOpen(false)} />
       </div>
     </section>
   );
